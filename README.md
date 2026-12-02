@@ -77,6 +77,7 @@ The course is designed for undergraduate and graduate students in biotechnology 
 	
 
 ## Session 6: **Preparing Scientific Poster and Oral Presentation Efficiently** 
+[AI for Generating Poster](https://www.facebook.com/share/r/19oQWCphMB/)\
 [Book="Speak Up Giving an Oral Presentation"](Speak_Up_Giving_an_Oral_Presentation.pdf)\
 [Book="The Art of Oral Scientific Presentation"](The_Art_of_Oral_Scientific_Presentation.pdf)\
 \
